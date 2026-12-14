@@ -1,0 +1,9 @@
+category,instrument,bid_or_deposit,ask_or_borrow,unit,source,comment
+spot,USD/MAD,9.9000,9.9400,MAD pour 1 devise,Énoncé - Dossier 4 (données communes),Cotation académique bid/ask - non issue du marché réel
+spot,EUR/MAD,10.8000,10.8400,MAD pour 1 devise,Énoncé - Dossier 4 (données communes),Cotation académique bid/ask - non issue du marché réel
+taux,MAD,0.0250,0.0300,"taux annuel simple, ACT/360",Énoncé - Dossier 4 (données communes),placement (bid) / emprunt (ask)
+taux,EUR,0.0180,0.0220,"taux annuel simple, ACT/360",Énoncé - Dossier 4 (données communes),placement (bid) / emprunt (ask)
+taux,USD,0.0400,0.0450,"taux annuel simple, ACT/360",Énoncé - Dossier 4 (données communes),placement (bid) / emprunt (ask)
+transaction,Paiement USD à J0,100000,,USD,Énoncé - Dossier 4,Décaissement fournisseur
+transaction,Encaissement USD à J+60,100000,,USD,Énoncé - Dossier 4,Encaissement client
+transaction,Alternative fournisseur en EUR,92000,,EUR,Énoncé - Dossier 4,Paiement immédiat en EUR

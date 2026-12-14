@@ -1,0 +1,16 @@
+type,name,usd_mad_bid_future,shock_vs_spot_bid,comment
+scenario,Très défavorable,9.00,,Hypothèse pédagogique du cas (non prévision)
+scenario,Défavorable,9.40,,Hypothèse pédagogique du cas (non prévision)
+scenario,Central,9.90,,Hypothèse pédagogique du cas (non prévision)
+scenario,Favorable,10.40,,Hypothèse pédagogique du cas (non prévision)
+scenario,Très favorable,10.90,,Hypothèse pédagogique du cas (non prévision)
+choc,-15%,,-0.15,Choc relatif appliqué au cours acheteur comptant
+choc,-10%,,-0.10,Choc relatif appliqué au cours acheteur comptant
+choc,-5%,,-0.05,Choc relatif appliqué au cours acheteur comptant
+choc,-3%,,-0.03,Choc relatif appliqué au cours acheteur comptant
+choc,-1%,,-0.01,Choc relatif appliqué au cours acheteur comptant
+choc,+1%,,0.01,Choc relatif appliqué au cours acheteur comptant
+choc,+3%,,0.03,Choc relatif appliqué au cours acheteur comptant
+choc,+5%,,0.05,Choc relatif appliqué au cours acheteur comptant
+choc,+10%,,0.10,Choc relatif appliqué au cours acheteur comptant
+choc,+15%,,0.15,Choc relatif appliqué au cours acheteur comptant
